@@ -1,0 +1,7 @@
+.gemini/
+gha-creds-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
